@@ -9,6 +9,10 @@ Built for **Stellar Hacks: Full Orbit** (Stellar Soroban · Protocol 30 · testn
 - **Network:** Stellar Testnet (`Test SDF Network ; September 2015`), free testnet XLM only — no mainnet, no payments.
 - **Demo video:** not included (optional under the hackathon rules).
 
+![RootRound dashboard — sandbox round, live on Stellar testnet](screenshots/dashboard-sandbox.png)
+
+*Live dashboard (`docs/`): the sandbox round's state and matching are read from the deployed contract on Stellar testnet. More screenshots: [`screenshots/simulator.png`](screenshots/simulator.png) (on-chain "what if" simulation) and [`screenshots/demo-finalized.png`](screenshots/demo-finalized.png) (finalized demo round).*
+
 ---
 
 ## The problem

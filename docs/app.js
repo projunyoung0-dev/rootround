@@ -125,7 +125,7 @@
   // ------------------------------------------------------------ render
   function statusOf(info) {
     const now = BigInt(Math.floor(Date.now() / 1000));
-    if (info.finalized) return { cls: 'final', text: 'Finalized · payouts open' };
+    if (info.finalized) return { cls: 'final', text: 'Finalized' };
     if (now < toBig(info.start)) return { cls: 'upcoming', text: 'Upcoming' };
     if (now >= toBig(info.end)) return { cls: 'ended', text: 'Window closed · ready to finalize' };
     return { cls: 'open', text: 'Open · accepting donations' };
@@ -161,7 +161,7 @@
 
     // Stats
     const stats = [
-      { k: 'Matching pool', v: `${fmtXlm(pool, decimals)} XLM`, s: 'locked in the contract' },
+      { k: 'Matching pool', v: `${fmtXlm(pool, decimals)} XLM`, s: 'funded by the organiser' },
       { k: 'Total donated', v: `${fmtXlm(totalDonated, decimals)} XLM`, s: `${live.projects.reduce((a, p) => a + Number(p.donor_count), 0)} donor gifts counted (unique donor×project)` },
       info.finalized
         ? { k: 'Matching allocated', v: `${fmtXlm(info.total_matched, decimals)} XLM`, s: `leftover ${fmtXlm(info.leftover, decimals)} XLM stays in contract` }
