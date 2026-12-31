@@ -1,0 +1,11 @@
+{
+  "name": "rootround-scripts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Deploy and demo scripts for RootRound (Stellar testnet)",
+  "license": "MIT",
+  "dependencies": {
+    "@stellar/stellar-sdk": "17.4.0"
+  }
+}

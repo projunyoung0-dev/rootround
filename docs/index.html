@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RootRound — Quadratic Funding, matched on-chain on Stellar</title>
+  <meta name="description" content="RootRound runs quadratic funding rounds on Stellar testnet. The matching math is computed by a Soroban contract, not a spreadsheet." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230b1022'/%3E%3Cpath d='M20 44 L34 26 L44 36 L52 24' stroke='%237ce7c4' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23ffd166'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="brand">
+        <svg class="logo" viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="32" r="30" fill="#0b1022" stroke="#2a3a66" stroke-width="2"/>
+          <path d="M16 43 L29 25 L40 36 L51 21" stroke="#7ce7c4" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="32" cy="32" r="4.5" fill="#ffd166"/>
+        </svg>
+        <div>
+          <h1>RootRound</h1>
+          <p class="tagline">Quadratic funding rounds for Stellar communities — the matching math runs on-chain, not in a spreadsheet.</p>
+        </div>
+      </div>
+      <div class="hero-links">
+        <a id="link-repo" href="https://github.com/projunyoung0-dev/rootround" target="_blank" rel="noopener">GitHub repository</a>
+        <a id="link-explorer" href="https://stellar.expert/explorer/testnet" target="_blank" rel="noopener">Stellar Expert (testnet)</a>
+        <a href="#how">How the matching works</a>
+      </div>
+      <div class="netbar">
+        <span class="pill live"><span class="dot"></span><span id="net-status">Connecting to Stellar testnet RPC…</span></span>
+        <span class="pill" id="net-ledger">Ledger —</span>
+        <span class="pill" id="net-protocol">Protocol —</span>
+        <span class="pill" id="net-time">Clock —</span>
+        <button class="btn ghost small" id="btn-refresh" type="button">Refresh live state</button>
+      </div>
+      <div id="fallback-banner" class="banner warn hidden">
+        Live RPC read failed, so this page is showing the <strong>last saved snapshot</strong> recorded with the repository (labelled below). It is not live data.
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="tabs" aria-label="Rounds">
+      <button class="tab active" data-round="sandbox" type="button">
+        <span class="tab-title">Sandbox round</span>
+        <span class="tab-sub">open · interactive simulation</span>
+      </button>
+      <button class="tab" data-round="demo" type="button">
+        <span class="tab-title">Completed demo round</span>
+        <span class="tab-sub">finalized · payouts done</span>
+      </button>
+    </section>
+
+    <section id="round-section">
+      <div id="loading" class="card muted">Loading round from Stellar testnet…</div>
+      <div id="round-error" class="card error hidden"></div>
+
+      <div id="round-body" class="hidden">
+        <div class="card round-head">
+          <div class="round-title">
+            <div>
+              <div class="eyebrow" id="r-role">—</div>
+              <h2 id="r-name">—</h2>
+              <div class="contract-line">
+                Contract <code id="r-contract">—</code>
+                <button class="btn ghost small" id="btn-copy-contract" type="button">Copy</button>
+                <a class="inline-link" id="r-explorer" target="_blank" rel="noopener">View on Stellar Expert ↗</a>
+              </div>
+            </div>
+            <span class="badge" id="r-status">—</span>
+          </div>
+
+          <div class="stats" id="r-stats"></div>
+          <div class="params" id="r-params"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h3>Projects &amp; matching</h3>
+            <span class="hint" id="matching-source">matching computed by the contract (preview_matching)</span>
+          </div>
+          <div id="projects" class="projects"></div>
+          <div class="totals" id="r-totals"></div>
+        </div>
+
+        <div class="card" id="simulator-card">
+          <div class="card-head">
+            <h3>What if? — on-chain simulation</h3>
+            <span class="hint">read-only view call · no tokens move · nothing is signed</span>
+          </div>
+          <div id="sim-body">
+            <p class="sim-intro">
+              Ask the contract what the matching <em>would be</em> if a donor gave more before the round closed.
+              The dashboard calls the contract's <code>simulate_donation</code> view through Stellar RPC simulation —
+              the result is computed by the deployed contract itself using the same code <code>finalize</code> runs.
+            </p>
+            <div class="sim-form">
+              <label>Project
+                <select id="sim-project"></select>
+              </label>
+              <label>Donor address
+                <input id="sim-donor" list="sim-donors" spellcheck="false" autocomplete="off" placeholder="G…" />
+                <datalist id="sim-donors"></datalist>
+              </label>
+              <label>Amount (XLM)
+                <input id="sim-amount" type="number" min="0.0000001" step="any" value="100" />
+              </label>
+              <button class="btn" id="btn-simulate" type="button">Simulate donation</button>
+            </div>
+            <div class="sim-quick" id="sim-quick"></div>
+            <div id="sim-result" class="sim-result hidden"></div>
+          </div>
+          <div id="sim-locked" class="muted hidden">
+            This round is finalized, so its matching is frozen. Open the <strong>Sandbox round</strong> tab to try the live simulation.
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h3>On-chain transactions</h3>
+            <span class="hint" id="tx-count">—</span>
+          </div>
+          <div id="tx-list" class="tx-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="how">
+      <h3>How the matching works</h3>
+      <div class="how-grid">
+        <div>
+          <h4>1 · Donate</h4>
+          <p>Anyone donates the round token (native XLM SAC on testnet) to a project during the round window. Donations go straight into the contract.</p>
+          <h4>2 · Root each donor, once</h4>
+          <p>For every donor and project the contract stores the donor's <em>cumulative</em> total and roots it:</p>
+          <pre>root_sum(project) = Σ_donor ⌊√(donor_total × 10¹⁸)⌋
+score(project)    = root_sum²</pre>
+          <p>Rooting the running total (not each transaction) means splitting one gift into many transfers does not buy extra matching.</p>
+        </div>
+        <div>
+          <h4>3 · Allocate the pool</h4>
+          <pre>match_i = pool × score_i / Σ score_j</pre>
+          <p>Same rules SDF used for its $50,000 XLM Stellar Community Growth QF round (Sept–Oct 2026), now enforced by code:</p>
+          <ul>
+            <li><strong>Cap</strong> — no project gets more than <code>cap_bps / 10 000</code> of the pool; excess is redistributed proportionally among uncapped projects.</li>
+            <li><strong>Minimum donation</strong> — a donor's cumulative total only counts toward matching once it reaches <code>min_donation</code>. Smaller gifts still belong to the project.</li>
+            <li><strong>Minimum total</strong> — a project whose counted donations + matching would stay below <code>min_total</code> gets no matching; its share is redistributed.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>4 · Finalize &amp; pay out</h4>
+          <p>After the window ends <strong>anyone</strong> can call <code>finalize()</code>; the contract computes and stores every allocation with integer math (no floats, no oracle, no admin input). <strong>Anyone</strong> can then call <code>payout(project_id)</code>, which sends donations + matching to the address registered when the project was added.</p>
+          <p>The organiser cannot withdraw the pool or donations, cannot change the result after finalize, and needs no special privileges for payouts.</p>
+          <h4>Verify it yourself</h4>
+          <p>The repository ships <code>scripts/qf_reference.py</code> (an independent Python implementation used to cross-check the Rust tests) and <code>scripts/verify.mjs</code> (re-reads every transaction hash and live contract state from testnet).</p>
+        </div>
+      </div>
+      <div class="honest">
+        <strong>Honest limits.</strong>
+        Testnet only, unaudited prototype — not for real funds. Sybil resistance is out of scope: the contract cannot tell two addresses belong to one person (the real Stellar round did that review off-chain after the round). It implements plain quadratic matching, not COCM cluster matching. One token and one round per contract instance; the organizer chooses which projects are listed (up to 32); amounts are capped at 100,000,000 tokens per donor for overflow safety; floor rounding leaves a few stroops of dust in the contract. This build was written with AI assistance and reviewed by its author.
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span>RootRound · MIT License · Built for <a href="https://dorahacks.io/hackathon/stellar-hacks-full-orbit" target="_blank" rel="noopener">Stellar Hacks: Full Orbit</a></span>
+    <span id="footer-data">—</span>
+  </footer>
+
+  <script src="vendor/stellar-sdk.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+/target
+/scripts/node_modules
+/scripts/__pycache__
+__pycache__/
+*.pyc
+deployments/.state.json
+.DS_Store
+contracts/rootround/test_snapshots

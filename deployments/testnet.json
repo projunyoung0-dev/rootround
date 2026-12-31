@@ -1,0 +1,656 @@
+{
+  "project": "RootRound",
+  "generatedAt": "2026-12-31T16:53:05.628Z",
+  "network": "testnet",
+  "networkPassphrase": "Test SDF Network ; September 2015",
+  "rpcUrl": "https://soroban-testnet.stellar.org",
+  "horizonUrl": "https://horizon-testnet.stellar.org",
+  "explorer": "https://stellar.expert/explorer/testnet",
+  "token": {
+    "address": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+    "symbol": "XLM (native SAC)",
+    "decimals": 7
+  },
+  "wasm": {
+    "sha256": "f23d516fd10e0217d7ebf5c50ede28838611a22d4a87e6abe28d090783ec96e6",
+    "size": 22652,
+    "uploadTx": "1c0308ae917c0a377d17c29539885f93835afc30214712c1f3d32dc4f49ef1c6",
+    "uploadLedger": 6542393
+  },
+  "deployer": "GCTIIOAABBCWF7EXHVTVU26B6SII4SMAM7V3CIR2CAM4NW7DMEA7YA3A",
+  "rounds": {
+    "sandbox": {
+      "role": "Sandbox round (open, interactive)",
+      "contractId": "CCAQ4MNQP6UZOCDQJKHHS3RR2QXZ66XQRXHORDCIKVJURZJMVSUDSGGI",
+      "explorerUrl": "https://stellar.expert/explorer/testnet/contract/CCAQ4MNQP6UZOCDQJKHHS3RR2QXZ66XQRXHORDCIKVJURZJMVSUDSGGI",
+      "deployTx": "38dbb89c81ad175044cf397d8e8dab03fd8b7a83fe0c64924f7920ae0f2a0f13",
+      "deployLedger": 6542394,
+      "params": {
+        "token": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+        "matchingPool": "2500000000",
+        "start": 1798735598,
+        "end": 1801327598,
+        "capBps": 4500,
+        "minDonation": "20000000",
+        "minTotal": "300000000"
+      },
+      "projects": [
+        {
+          "id": 0,
+          "key": "p0",
+          "name": "Soroban Study Circle — Seoul",
+          "owner": "GASNGDB5LGTDRWMZ2CCPMXLZIOKQCWB7SIOPJEXSJMYTAZO4XTR6KEAL",
+          "addTx": "33e206a4898d9e5e2a3f6c2965b988b3d27bd4a4e22afda2a9c70d1ccfb71b2e"
+        },
+        {
+          "id": 1,
+          "key": "p1",
+          "name": "Builder Bootcamp — Lagos",
+          "owner": "GBGZESDP5NGEBGIRMDJGUHFOYFZEW3M5BEA5UUEZFY774D6UBL7MHJSZ",
+          "addTx": "05278d90b6a4beb3d0f58e3f86b54d4d9209d0d5a2cf9fc80fbfabb982233c1e"
+        },
+        {
+          "id": 2,
+          "key": "p2",
+          "name": "Anchor Workshop — Nairobi",
+          "owner": "GB3KH6QYC4623ICSC4JJF4TU7KTXVLTW6P2RCCNJF7EF5YDB2WG2Y7KC",
+          "addTx": "56c80c9223c6f87ddfd22486f52d3fed36e66260280426bde6c03bdcfba3070a"
+        },
+        {
+          "id": 3,
+          "key": "p3",
+          "name": "Campus Meetup — Manila",
+          "owner": "GBSZERD2LUZY7R6IGBIUQR3TCSUSXBCXTBFKMZXXFZBT4BFDZXF5KO7J",
+          "addTx": "d3ddbb07ad0dd0f145635afca5877b8223bffeaf5784b5a09eaa9025d92a5aaf"
+        }
+      ],
+      "donations": [
+        {
+          "index": 0,
+          "donorKey": "d1",
+          "donor": "GBJ4PPNE5GKEQ5HHRLADK3YUA6APLCRCGLBLJRQOGHVSHWYAO7A2KVNA",
+          "projectId": 0,
+          "amount": "500000000",
+          "donorTotal": "500000000",
+          "tx": "9d508611312d7e81bc0fb72b98831bd4527c0c9afe576501d94aa9fffd94711c",
+          "ledger": 6542404
+        },
+        {
+          "index": 1,
+          "donorKey": "d2",
+          "donor": "GB6H2VUU5K7JDWRWMHW3ESXWLP66XCSZYILSRAEPA6IV6OCFSILTV2AA",
+          "projectId": 0,
+          "amount": "200000000",
+          "donorTotal": "200000000",
+          "tx": "2cc905d3f80218891903099a809189f558867bccaef98574ea86c68e86ec21df",
+          "ledger": 6542405
+        },
+        {
+          "index": 2,
+          "donorKey": "d3",
+          "donor": "GDWH7AHYBDUXEL24P6ZV5GGWXQYJJLGBUHN7LW4RIZQYE4ZN3MJRYPAM",
+          "projectId": 0,
+          "amount": "200000000",
+          "donorTotal": "200000000",
+          "tx": "200b8b4b9e2727c904a9130f845b35c3868d50f053ac72fe1cbdd916035ae506",
+          "ledger": 6542406
+        },
+        {
+          "index": 3,
+          "donorKey": "d4",
+          "donor": "GBQM37LAZTWRNQM2N5BN4D35DVRHU74TESWEVGO3VRKBBYPBNHBHJF6G",
+          "projectId": 0,
+          "amount": "200000000",
+          "donorTotal": "200000000",
+          "tx": "eabee7da4b9733d53e1756da3e9b5708c601f5c75cf288f0f357cf3159ce93f8",
+          "ledger": 6542407
+        },
+        {
+          "index": 4,
+          "donorKey": "d5",
+          "donor": "GAQ4O2SMM2JR6SFDHOERWM3D3BWAE7XD7TZA7O4V2UPHJRJTIRXDSW7M",
+          "projectId": 0,
+          "amount": "200000000",
+          "donorTotal": "200000000",
+          "tx": "b6e12e5a291749ae74373c830e446abcdefc1ef1380306d38041ca0bad854437",
+          "ledger": 6542408
+        },
+        {
+          "index": 5,
+          "donorKey": "d1",
+          "donor": "GBJ4PPNE5GKEQ5HHRLADK3YUA6APLCRCGLBLJRQOGHVSHWYAO7A2KVNA",
+          "projectId": 1,
+          "amount": "400000000",
+          "donorTotal": "400000000",
+          "tx": "61874fac6aec268850db107152890807fbb11bc76ba90187f9419c7a24e49603",
+          "ledger": 6542409
+        },
+        {
+          "index": 6,
+          "donorKey": "d2",
+          "donor": "GB6H2VUU5K7JDWRWMHW3ESXWLP66XCSZYILSRAEPA6IV6OCFSILTV2AA",
+          "projectId": 1,
+          "amount": "400000000",
+          "donorTotal": "400000000",
+          "tx": "aa5ea91d8b4bec55644bd65f23db2ec6810bd9cb608595fc5f63d3e9a6865d9d",
+          "ledger": 6542410
+        },
+        {
+          "index": 7,
+          "donorKey": "d6",
+          "donor": "GBMXKOWQF2NH4V2M7F4K6ZTUMGPCQL4NHQO53ZWIXN6VXXHK4HOQJOWJ",
+          "projectId": 1,
+          "amount": "400000000",
+          "donorTotal": "400000000",
+          "tx": "283f90b6019d93012ab37bc9dc652bd62d715a393f952e23d0a121422ec0562f",
+          "ledger": 6542411
+        },
+        {
+          "index": 8,
+          "donorKey": "d3",
+          "donor": "GDWH7AHYBDUXEL24P6ZV5GGWXQYJJLGBUHN7LW4RIZQYE4ZN3MJRYPAM",
+          "projectId": 2,
+          "amount": "150000000",
+          "donorTotal": "150000000",
+          "tx": "cc823aa25b1fc81ccc3d5836bc5a25233190b72e9fd8ed2c5497a7ee94fce1e3",
+          "ledger": 6542412
+        },
+        {
+          "index": 9,
+          "donorKey": "d4",
+          "donor": "GBQM37LAZTWRNQM2N5BN4D35DVRHU74TESWEVGO3VRKBBYPBNHBHJF6G",
+          "projectId": 2,
+          "amount": "150000000",
+          "donorTotal": "150000000",
+          "tx": "60970296dc3757c2cddb0053530e9472d3ab2414289bbbea13aebe6232185d5d",
+          "ledger": 6542413
+        },
+        {
+          "index": 10,
+          "donorKey": "d7",
+          "donor": "GCY5V2IO7LJUUJ4IRTQQJJBPDJEKFZXV7FVLDVIIFMSSRC5UKPJNTTET",
+          "projectId": 2,
+          "amount": "10000000",
+          "donorTotal": "10000000",
+          "tx": "f2ce0ebcadadf5c5180b61f1e95ecd42e0a9f1b69c86af863190ba061e52d187",
+          "ledger": 6542414
+        },
+        {
+          "index": 11,
+          "donorKey": "d5",
+          "donor": "GAQ4O2SMM2JR6SFDHOERWM3D3BWAE7XD7TZA7O4V2UPHJRJTIRXDSW7M",
+          "projectId": 3,
+          "amount": "80000000",
+          "donorTotal": "80000000",
+          "tx": "ac7651ba95558393c7c747e0ade37a327c4c62c0d109311c25acae162c101c7a",
+          "ledger": 6542415
+        },
+        {
+          "index": 12,
+          "donorKey": "d8",
+          "donor": "GA2INILFJXNII76Z4KFQRZRMA7RUJLGHLO57S2B3PW6HP2WHLPEW4TS7",
+          "projectId": 3,
+          "amount": "60000000",
+          "donorTotal": "60000000",
+          "tx": "86ed440c7a853c4c80ef21fc913be31d435ccace37c9b6b71c9bce291bdf0ab1",
+          "ledger": 6542416
+        }
+      ],
+      "finalizeTx": null,
+      "payouts": [],
+      "transactions": [
+        {
+          "step": "deploy",
+          "hash": "38dbb89c81ad175044cf397d8e8dab03fd8b7a83fe0c64924f7920ae0f2a0f13",
+          "ledger": 6542394
+        },
+        {
+          "step": "add_project:0",
+          "hash": "33e206a4898d9e5e2a3f6c2965b988b3d27bd4a4e22afda2a9c70d1ccfb71b2e",
+          "ledger": 6542395
+        },
+        {
+          "step": "add_project:1",
+          "hash": "05278d90b6a4beb3d0f58e3f86b54d4d9209d0d5a2cf9fc80fbfabb982233c1e",
+          "ledger": 6542396
+        },
+        {
+          "step": "add_project:2",
+          "hash": "56c80c9223c6f87ddfd22486f52d3fed36e66260280426bde6c03bdcfba3070a",
+          "ledger": 6542397
+        },
+        {
+          "step": "add_project:3",
+          "hash": "d3ddbb07ad0dd0f145635afca5877b8223bffeaf5784b5a09eaa9025d92a5aaf",
+          "ledger": 6542398
+        },
+        {
+          "step": "donate:d1->p0:50XLM",
+          "hash": "9d508611312d7e81bc0fb72b98831bd4527c0c9afe576501d94aa9fffd94711c",
+          "ledger": 6542404
+        },
+        {
+          "step": "donate:d2->p0:20XLM",
+          "hash": "2cc905d3f80218891903099a809189f558867bccaef98574ea86c68e86ec21df",
+          "ledger": 6542405
+        },
+        {
+          "step": "donate:d3->p0:20XLM",
+          "hash": "200b8b4b9e2727c904a9130f845b35c3868d50f053ac72fe1cbdd916035ae506",
+          "ledger": 6542406
+        },
+        {
+          "step": "donate:d4->p0:20XLM",
+          "hash": "eabee7da4b9733d53e1756da3e9b5708c601f5c75cf288f0f357cf3159ce93f8",
+          "ledger": 6542407
+        },
+        {
+          "step": "donate:d5->p0:20XLM",
+          "hash": "b6e12e5a291749ae74373c830e446abcdefc1ef1380306d38041ca0bad854437",
+          "ledger": 6542408
+        },
+        {
+          "step": "donate:d1->p1:40XLM",
+          "hash": "61874fac6aec268850db107152890807fbb11bc76ba90187f9419c7a24e49603",
+          "ledger": 6542409
+        },
+        {
+          "step": "donate:d2->p1:40XLM",
+          "hash": "aa5ea91d8b4bec55644bd65f23db2ec6810bd9cb608595fc5f63d3e9a6865d9d",
+          "ledger": 6542410
+        },
+        {
+          "step": "donate:d6->p1:40XLM",
+          "hash": "283f90b6019d93012ab37bc9dc652bd62d715a393f952e23d0a121422ec0562f",
+          "ledger": 6542411
+        },
+        {
+          "step": "donate:d3->p2:15XLM",
+          "hash": "cc823aa25b1fc81ccc3d5836bc5a25233190b72e9fd8ed2c5497a7ee94fce1e3",
+          "ledger": 6542412
+        },
+        {
+          "step": "donate:d4->p2:15XLM",
+          "hash": "60970296dc3757c2cddb0053530e9472d3ab2414289bbbea13aebe6232185d5d",
+          "ledger": 6542413
+        },
+        {
+          "step": "donate:d7->p2:1XLM",
+          "hash": "f2ce0ebcadadf5c5180b61f1e95ecd42e0a9f1b69c86af863190ba061e52d187",
+          "ledger": 6542414
+        },
+        {
+          "step": "donate:d5->p3:8XLM",
+          "hash": "ac7651ba95558393c7c747e0ade37a327c4c62c0d109311c25acae162c101c7a",
+          "ledger": 6542415
+        },
+        {
+          "step": "donate:d8->p3:6XLM",
+          "hash": "86ed440c7a853c4c80ef21fc913be31d435ccace37c9b6b71c9bce291bdf0ab1",
+          "ledger": 6542416
+        }
+      ],
+      "liveState": {
+        "round": {
+          "admin": "GCTIIOAABBCWF7EXHVTVU26B6SII4SMAM7V3CIR2CAM4NW7DMEA7YA3A",
+          "cap_bps": 4500,
+          "end": "1801327598",
+          "finalized": false,
+          "leftover": "0",
+          "matching_pool": "2500000000",
+          "min_donation": "20000000",
+          "min_total": "300000000",
+          "project_count": 4,
+          "start": "1798735598",
+          "token": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+          "token_decimals": 7,
+          "token_symbol": "native",
+          "total_donated": "2950000000",
+          "total_matched": "0"
+        },
+        "projects": [
+          {
+            "counted": "1300000000",
+            "donated": "1300000000",
+            "donor_count": 5,
+            "id": 0,
+            "matching": "0",
+            "name": "Soroban Study Circle — Seoul",
+            "owner": "GASNGDB5LGTDRWMZ2CCPMXLZIOKQCWB7SIOPJEXSJMYTAZO4XTR6KEAL",
+            "paid_out": false,
+            "root_sum": "78929222269917"
+          },
+          {
+            "counted": "1200000000",
+            "donated": "1200000000",
+            "donor_count": 3,
+            "id": 1,
+            "matching": "0",
+            "name": "Builder Bootcamp — Lagos",
+            "owner": "GBGZESDP5NGEBGIRMDJGUHFOYFZEW3M5BEA5UUEZFY774D6UBL7MHJSZ",
+            "paid_out": false,
+            "root_sum": "60000000000000"
+          },
+          {
+            "counted": "300000000",
+            "donated": "310000000",
+            "donor_count": 3,
+            "id": 2,
+            "matching": "0",
+            "name": "Anchor Workshop — Nairobi",
+            "owner": "GB3KH6QYC4623ICSC4JJF4TU7KTXVLTW6P2RCCNJF7EF5YDB2WG2Y7KC",
+            "paid_out": false,
+            "root_sum": "27657175087998"
+          },
+          {
+            "counted": "140000000",
+            "donated": "140000000",
+            "donor_count": 2,
+            "id": 3,
+            "matching": "0",
+            "name": "Campus Meetup — Manila",
+            "owner": "GBSZERD2LUZY7R6IGBIUQR3TCSUSXBCXTBFKMZXXFZBT4BFDZXF5KO7J",
+            "paid_out": false,
+            "root_sum": "16690238602413"
+          }
+        ],
+        "preview": [
+          {
+            "counted": "1300000000",
+            "donated": "1300000000",
+            "matching": "1125000000",
+            "project_id": 0
+          },
+          {
+            "counted": "1200000000",
+            "donated": "1200000000",
+            "matching": "1125000000",
+            "project_id": 1
+          },
+          {
+            "counted": "300000000",
+            "donated": "310000000",
+            "matching": "250000000",
+            "project_id": 2
+          },
+          {
+            "counted": "140000000",
+            "donated": "140000000",
+            "matching": "0",
+            "project_id": 3
+          }
+        ],
+        "contractTokenBalance": "5450000000"
+      }
+    },
+    "demo": {
+      "role": "Completed demo round (whale vs crowd)",
+      "contractId": "CDCWINR3HHLOEPRAOO6VML73ND4KAETSJZSTPXPZ4MD7YZTU2PLRRL52",
+      "explorerUrl": "https://stellar.expert/explorer/testnet/contract/CDCWINR3HHLOEPRAOO6VML73ND4KAETSJZSTPXPZ4MD7YZTU2PLRRL52",
+      "deployTx": "630283fa8928331ce4432f3b55e63ee0b2bd472f32f2c19f1dea5946e6a58037",
+      "deployLedger": 6542426,
+      "params": {
+        "token": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+        "matchingPool": "1000000000",
+        "start": 1798735784,
+        "end": 1798735934,
+        "capBps": 10000,
+        "minDonation": "0",
+        "minTotal": "0"
+      },
+      "projects": [
+        {
+          "id": 0,
+          "key": "p0",
+          "name": "Whale-backed project",
+          "owner": "GASNGDB5LGTDRWMZ2CCPMXLZIOKQCWB7SIOPJEXSJMYTAZO4XTR6KEAL",
+          "addTx": "703f6a2653baf19285bca0a1ad3a4ad49dc3b45036eea900b0cfb609d402b350"
+        },
+        {
+          "id": 1,
+          "key": "p1",
+          "name": "Crowd-backed project",
+          "owner": "GBGZESDP5NGEBGIRMDJGUHFOYFZEW3M5BEA5UUEZFY774D6UBL7MHJSZ",
+          "addTx": "71630893ea95ef83326baa1248cbae8e093d5650b28cc9df12de4230b52c703e"
+        },
+        {
+          "id": 2,
+          "key": "p2",
+          "name": "Small project",
+          "owner": "GB3KH6QYC4623ICSC4JJF4TU7KTXVLTW6P2RCCNJF7EF5YDB2WG2Y7KC",
+          "addTx": "7aa5377374ca1248a04c8f217f26eebb2c0304aa402fdc451c1408c5fc17b18c"
+        }
+      ],
+      "donations": [
+        {
+          "index": 0,
+          "donorKey": "d1",
+          "donor": "GBJ4PPNE5GKEQ5HHRLADK3YUA6APLCRCGLBLJRQOGHVSHWYAO7A2KVNA",
+          "projectId": 0,
+          "amount": "1000000000",
+          "donorTotal": "1000000000",
+          "tx": "7f26334d669263a5cfe5d8586e3282d559918a1e8799300d42dc47462d46a3ec",
+          "ledger": 6542430
+        },
+        {
+          "index": 1,
+          "donorKey": "d2",
+          "donor": "GB6H2VUU5K7JDWRWMHW3ESXWLP66XCSZYILSRAEPA6IV6OCFSILTV2AA",
+          "projectId": 1,
+          "amount": "250000000",
+          "donorTotal": "250000000",
+          "tx": "cc6a7b85bdc4defb40b951119682d9722389c26c8f2246f823eb3c2e48431b4d",
+          "ledger": 6542431
+        },
+        {
+          "index": 2,
+          "donorKey": "d3",
+          "donor": "GDWH7AHYBDUXEL24P6ZV5GGWXQYJJLGBUHN7LW4RIZQYE4ZN3MJRYPAM",
+          "projectId": 1,
+          "amount": "250000000",
+          "donorTotal": "250000000",
+          "tx": "bec7b46038670a06ef710dd0116a43af0784772753dddea796883944df5da93e",
+          "ledger": 6542433
+        },
+        {
+          "index": 3,
+          "donorKey": "d4",
+          "donor": "GBQM37LAZTWRNQM2N5BN4D35DVRHU74TESWEVGO3VRKBBYPBNHBHJF6G",
+          "projectId": 1,
+          "amount": "250000000",
+          "donorTotal": "250000000",
+          "tx": "1aaf15c713226ee8f5e2df220e73f9146a5c9d52dbaafc33995587af6d025135",
+          "ledger": 6542434
+        },
+        {
+          "index": 4,
+          "donorKey": "d5",
+          "donor": "GAQ4O2SMM2JR6SFDHOERWM3D3BWAE7XD7TZA7O4V2UPHJRJTIRXDSW7M",
+          "projectId": 1,
+          "amount": "250000000",
+          "donorTotal": "250000000",
+          "tx": "5110bf57a2f29382308e3893e2907971abed47364dfd0a1c8d77e9bacc27d24c",
+          "ledger": 6542435
+        },
+        {
+          "index": 5,
+          "donorKey": "d6",
+          "donor": "GBMXKOWQF2NH4V2M7F4K6ZTUMGPCQL4NHQO53ZWIXN6VXXHK4HOQJOWJ",
+          "projectId": 2,
+          "amount": "100000000",
+          "donorTotal": "100000000",
+          "tx": "d786ba2c712158c1134685f815fd6ca5b2f194c3bb42077c3cd9f1e863a4b61e",
+          "ledger": 6542436
+        }
+      ],
+      "finalizeTx": "96362b0e8a668f25acb3a84441a381c9a08c4801aab9e3b9f47acadfa12b2ef5",
+      "payouts": [
+        {
+          "projectId": 0,
+          "tx": "b69d83aa99e4266b5ffc021bc763e724d187a6a1959e85fc722257e66f7414f6",
+          "ledger": 6542457,
+          "amount": "1196078431"
+        },
+        {
+          "projectId": 1,
+          "tx": "dec6a0576a73e6a4847f5d4b87c86c60e2758e12925e57348bd3310363cb1491",
+          "ledger": 6542458,
+          "amount": "1784313725"
+        },
+        {
+          "projectId": 2,
+          "tx": "f0c07475c8f093cad3e084be79c71efb65766f8518bdc046a5a6078bb9c64695",
+          "ledger": 6542459,
+          "amount": "119607843"
+        }
+      ],
+      "transactions": [
+        {
+          "step": "deploy",
+          "hash": "630283fa8928331ce4432f3b55e63ee0b2bd472f32f2c19f1dea5946e6a58037",
+          "ledger": 6542426
+        },
+        {
+          "step": "add_project:0",
+          "hash": "703f6a2653baf19285bca0a1ad3a4ad49dc3b45036eea900b0cfb609d402b350",
+          "ledger": 6542427
+        },
+        {
+          "step": "add_project:1",
+          "hash": "71630893ea95ef83326baa1248cbae8e093d5650b28cc9df12de4230b52c703e",
+          "ledger": 6542428
+        },
+        {
+          "step": "add_project:2",
+          "hash": "7aa5377374ca1248a04c8f217f26eebb2c0304aa402fdc451c1408c5fc17b18c",
+          "ledger": 6542429
+        },
+        {
+          "step": "donate:d1->p0:100XLM",
+          "hash": "7f26334d669263a5cfe5d8586e3282d559918a1e8799300d42dc47462d46a3ec",
+          "ledger": 6542430
+        },
+        {
+          "step": "donate:d2->p1:25XLM",
+          "hash": "cc6a7b85bdc4defb40b951119682d9722389c26c8f2246f823eb3c2e48431b4d",
+          "ledger": 6542431
+        },
+        {
+          "step": "donate:d3->p1:25XLM",
+          "hash": "bec7b46038670a06ef710dd0116a43af0784772753dddea796883944df5da93e",
+          "ledger": 6542433
+        },
+        {
+          "step": "donate:d4->p1:25XLM",
+          "hash": "1aaf15c713226ee8f5e2df220e73f9146a5c9d52dbaafc33995587af6d025135",
+          "ledger": 6542434
+        },
+        {
+          "step": "donate:d5->p1:25XLM",
+          "hash": "5110bf57a2f29382308e3893e2907971abed47364dfd0a1c8d77e9bacc27d24c",
+          "ledger": 6542435
+        },
+        {
+          "step": "donate:d6->p2:10XLM",
+          "hash": "d786ba2c712158c1134685f815fd6ca5b2f194c3bb42077c3cd9f1e863a4b61e",
+          "ledger": 6542436
+        },
+        {
+          "step": "finalize",
+          "hash": "96362b0e8a668f25acb3a84441a381c9a08c4801aab9e3b9f47acadfa12b2ef5",
+          "ledger": 6542456
+        },
+        {
+          "step": "payout:0",
+          "hash": "b69d83aa99e4266b5ffc021bc763e724d187a6a1959e85fc722257e66f7414f6",
+          "ledger": 6542457
+        },
+        {
+          "step": "payout:1",
+          "hash": "dec6a0576a73e6a4847f5d4b87c86c60e2758e12925e57348bd3310363cb1491",
+          "ledger": 6542458
+        },
+        {
+          "step": "payout:2",
+          "hash": "f0c07475c8f093cad3e084be79c71efb65766f8518bdc046a5a6078bb9c64695",
+          "ledger": 6542459
+        }
+      ],
+      "liveState": {
+        "round": {
+          "admin": "GCTIIOAABBCWF7EXHVTVU26B6SII4SMAM7V3CIR2CAM4NW7DMEA7YA3A",
+          "cap_bps": 10000,
+          "end": "1798735934",
+          "finalized": true,
+          "leftover": "1",
+          "matching_pool": "1000000000",
+          "min_donation": "0",
+          "min_total": "0",
+          "project_count": 3,
+          "start": "1798735784",
+          "token": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+          "token_decimals": 7,
+          "token_symbol": "native",
+          "total_donated": "2100000000",
+          "total_matched": "999999999"
+        },
+        "projects": [
+          {
+            "counted": "1000000000",
+            "donated": "1000000000",
+            "donor_count": 1,
+            "id": 0,
+            "matching": "196078431",
+            "name": "Whale-backed project",
+            "owner": "GASNGDB5LGTDRWMZ2CCPMXLZIOKQCWB7SIOPJEXSJMYTAZO4XTR6KEAL",
+            "paid_out": true,
+            "root_sum": "31622776601683"
+          },
+          {
+            "counted": "1000000000",
+            "donated": "1000000000",
+            "donor_count": 4,
+            "id": 1,
+            "matching": "784313725",
+            "name": "Crowd-backed project",
+            "owner": "GBGZESDP5NGEBGIRMDJGUHFOYFZEW3M5BEA5UUEZFY774D6UBL7MHJSZ",
+            "paid_out": true,
+            "root_sum": "63245553203364"
+          },
+          {
+            "counted": "100000000",
+            "donated": "100000000",
+            "donor_count": 1,
+            "id": 2,
+            "matching": "19607843",
+            "name": "Small project",
+            "owner": "GB3KH6QYC4623ICSC4JJF4TU7KTXVLTW6P2RCCNJF7EF5YDB2WG2Y7KC",
+            "paid_out": true,
+            "root_sum": "10000000000000"
+          }
+        ],
+        "preview": [
+          {
+            "counted": "1000000000",
+            "donated": "1000000000",
+            "matching": "196078431",
+            "project_id": 0
+          },
+          {
+            "counted": "1000000000",
+            "donated": "1000000000",
+            "matching": "784313725",
+            "project_id": 1
+          },
+          {
+            "counted": "100000000",
+            "donated": "100000000",
+            "matching": "19607843",
+            "project_id": 2
+          }
+        ],
+        "contractTokenBalance": "1"
+      }
+    }
+  }
+}
