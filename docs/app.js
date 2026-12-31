@@ -194,7 +194,7 @@
       return { p, pid, matching };
     });
     const maxMatch = rows.reduce((m, r) => (r.matching > m ? r.matching : m), 0n);
-    $('projects').innerHTML = rows.map(({ p, matching }) => {
+    $('projects').innerHTML = rows.map(({ p, pid, matching }) => {
       const donated = toBig(p.donated);
       const counted = toBig(p.counted);
       const pct = maxMatch > 0n ? Number((matching * 1000n) / maxMatch) / 10 : 0;
